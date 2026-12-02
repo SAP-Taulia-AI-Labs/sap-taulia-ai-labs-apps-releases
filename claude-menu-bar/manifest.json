@@ -1,6 +1,6 @@
 {
-  "version": "2.4.3",
-  "download_url": "https://github.com/SAP-Taulia-AI-Labs/sap-taulia-ai-labs-apps-releases/releases/download/claude-menu-bar-v2.4.3/SAPTauliaAIHub-macOS-2.4.3.pkg",
-  "sha256": "3b78caba6f0f991d7fa8941ca073879ea02b17fc0e6e32cfe72ac9e5ca70ac36",
-  "release_notes": "A-F model grade, LiteLLM budget alerts on the menu bar icon, current models for Claude Code and Desktop, Enroll and Rotate buttons, and a more compact Home. Vertex AI support is removed."
+  "version": "2.4.9",
+  "download_url": "https://github.com/SAP-Taulia-AI-Labs/sap-taulia-ai-labs-apps-releases/releases/download/claude-menu-bar-v2.4.9/SAPTauliaAIHub-macOS-2.4.9.pkg",
+  "sha256": "09b2ded08abb2ad60b718216e3bb28dff7463a07a4c8bc8a254719789ac50593",
+  "release_notes": "Cost and token totals now come straight from your LiteLLM gateway, so router traffic is no longer shown as zero, and double-counted usage is fixed."
 }
